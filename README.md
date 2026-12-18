@@ -83,3 +83,4 @@ gh run view <run-id> --log
 - [2026-W48](weekly/2026-W48.md)
 - [2026-W49](weekly/2026-W49.md)
 - [2026-W50](weekly/2026-W50.md)
+- [2026-W51](weekly/2026-W51.md)
